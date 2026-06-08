@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.env
+.chroma_db/
+chroma_db/
+uploads/
+node_modules/
+dist/
+build/
+.DS_Store
